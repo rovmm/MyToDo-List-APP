@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+  background: linear-gradient(135deg, #13252d, #294954, #36667a);
+  color: #fffffff8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+
+.container {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.388);
+}
+
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1bcdf1ed;
+}
+
+/* La zone pour ajouter une tâche */
+.input-area {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+/* Le champ de saisie */
+#task-input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  outline: none;
+  font-size: 14px;
+}
+
+#task-input::placeholder {
+  color: #ccc;
+}
+
+/* Le bouton pour ajouter */
+#add-btn {
+  margin-left: 10px;
+  width: 45px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #00d4ff, #0078ff);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#add-btn:hover {
+  transform: scale(1.1);
+  background: linear-gradient(90deg, #0078ff, #00d4ff);
+}
+
+/* La liste des tâches */
+ul {
+  list-style: none;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+/* Chaque élément de la liste */
+li {
+  background: rgba(255,255,255,0.12);
+  padding: 12px 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+li:hover {
+  transform: translateY(-2px);
+  background: rgba(255,255,255,0.18);
+}
+
+/* Quand une tâche est terminée */
+.completed {
+  text-decoration: line-through;
+  color: #bbb;
+}
+
+/* Le bouton pour supprimer */
+button.delete-btn {
+  border: none;
+  background: transparent;
+  color: #ff4b5c;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button.delete-btn:hover {
+  transform: scale(1.2);
+}
+
+/* Le petit pied de page */
+footer {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 12px;
+  color: #aaa;
+}
